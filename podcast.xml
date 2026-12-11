@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/"><channel><title>European C&amp;I BESS &amp; Grid Compliance Engineering Briefings | Linker Technology GmbH</title><description>English and German recordings on grid connection, storage cabinet sizing and equipment certificates for European engineering teams.</description><link>https://de-linker.com/eu-grid-compliance/</link><language>en</language><lastBuildDate>Fri, 11 Dec 2026 02:13:44 GMT</lastBuildDate><atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/><atom:link href="https://linker-technology-gmbh.github.io/podcast.xml" rel="self" type="application/rss+xml"/><itunes:author>Linker Technology GmbH</itunes:author><itunes:owner><itunes:name>Chester John</itunes:name><itunes:email>chester@de-linker.com</itunes:email></itunes:owner><itunes:image href="https://linker-technology-gmbh.github.io/assets/podcast-cover-1400.png"/><itunes:explicit>false</itunes:explicit><itunes:category text="Technology"/>
+<item><title>Grid charging and § 14a EnWG (EN)</title><description>How metering arrangements and the choice of tariff module affect controllable grid charging.</description><link>https://de-linker.com/eu-grid-compliance/enwg-14a-solarspitzengesetz/</link><guid isPermaLink="false">https://archive.org/download/enwg-14a-solarspitzengesetz-speicher-2026-de-en/enwg-14a-en-podcast.mp3</guid><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><dc:language>en</dc:language><itunes:duration>937</itunes:duration><itunes:explicit>false</itunes:explicit><enclosure url="https://archive.org/download/enwg-14a-solarspitzengesetz-speicher-2026-de-en/enwg-14a-en-podcast.mp3" length="22479597" type="audio/mpeg"/><content:encoded><![CDATA[<p>How metering arrangements and the choice of tariff module affect controllable grid charging.</p><h3>Guides, compatibility and equipment</h3><ul>
+<li><a href="https://de-linker.com/eu-grid-compliance/enwg-14a-solarspitzengesetz/">EnWG § 14a and grid charging</a></li>
+<li><a href="https://de-linker.com/eu-grid-compliance/">EU grid compliance</a></li>
+<li><a href="https://de-linker.com/inverter-battery-compatibility/goodwe/">GoodWe compatibility matrix</a></li>
+<li><a href="https://de-linker.com/product/goodwe-esa-gw125-261-esa-lcn-g10/">GoodWe GW125/261-ESA-LCN-G10</a></li>
+<li><a href="https://de-linker.com/product/saj-chs2-50k-t6-x/">SAJ CHS2-50K-T6-X</a></li>
+</ul><h3>Company records and technical sources</h3><ul>
+<li><a href="https://figshare.com/articles/dataset/European_C_I_BESS_Grid_Compliance_Customs_Classification_OEM_Compatibility_Open_Reference_Dataset_2026_/35233933">Figshare</a></li>
+<li><a href="https://www.a2a-registry.org/agent/com.de_linker.linker">A2A Registry</a></li>
+<li><a href="https://apis.io/providers/de-linker-com/">APIs.io</a></li>
+<li><a href="https://linker-technology-gmbh.gitbook.io/de-linker">GitBook.io</a></li>
+<li><a href="https://data.mendeley.com/datasets/hr3xxt24r8/1">Mendeley Data</a></li>
+<li><a href="https://eu-ci-bess-grid-reference.readthedocs.io/en/latest/">Read the Docs</a></li>
+<li><a href="https://energypedia.info/wiki/Linker_Technology_GmbH">Energypedia.info</a></li>
+<li><a href="https://github.com/Linker-Technology-GmbH">github.com</a></li>
+<li><a href="https://glama.ai/mcp/servers/Linker-Technology-GmbH/eu-bess-grid-mcp">Glama</a></li>
+<li><a href="https://huggingface.co/datasets/Linker-Technology-GmbH/eu-ci-bess-grid-reference">Hugging Face</a></li>
+<li><a href="https://mcpservers.org/servers/linker-technology-gmbh/eu-bess-grid-mcp">mcpservers.org</a></li>
+<li><a href="https://openei.org/wiki/Linker_Technology_GmbH">OpenEI</a></li>
+<li><a href="https://app.dealroom.co/companies/linker_technology_gmbh">Dealroom.co</a></li>
+<li><a href="https://www.enfsolar.com/linker">ENF Solar</a></li>
+<li><a href="https://www.europages.de/de/firma/linker-technology-gmbh-22436516">Europages DE</a></li>
+<li><a href="https://www.northdata.de/Linker%20Technology%20GmbH,%20Barleben/Amtsgericht%20Stendal%20HRB%2033824">North Data DE</a></li>
+<li><a href="https://www.online-handelsregister.de/handelsregisterauszug/st/Stendal/HRB/33824/Linker-Technology-GmbH">Online-Handelsregister</a></li>
+<li><a href="https://theorg.com/org/linker-technology-gmbh">TheOrg.com</a></li>
+<li><a href="https://de.trustpilot.com/review/de-linker.com">Trustpilot Business (DE)</a></li>
+<li><a href="https://www.wlw.de/de/firma/linker-technology-gmbh-22436518">WLW (Wer liefert was)</a></li>
+<li><a href="https://www.11880.com/branchenbuch/barleben/250424085B114309018/linker-technology-gmbh.html">11880.com</a></li>
+<li><a href="https://b2bcommunity.net/b2b-firmen/linker-technology-gmbh/">B2BCommunity.net</a></li>
+<li><a href="https://www.finderr.de/linker.com-elektrogrosshandel-barleben-linker-technology-gmbh-101982282">Finderr.de</a></li>
+<li><a href="https://www.firmguide.de/branchenbuch/unternehmen/?id=1313">FirmGuide.de</a></li>
+<li><a href="https://www.go-findyou.de/eintrag/linker-technology-gmbh-b2b-gewerbespeicher-pv-systemtechnik">Go-FindYou.de</a></li>
+<li><a href="https://handwerkernet.de/neuanmeldungen-1.html">Handwerkernet</a></li>
+<li><a href="https://listacross.eu/en/germany/barleben/linker-technology-gmbh">listacross.eu</a></li>
+</ul>]]></content:encoded></item>
+<item><title>Netzladung und § 14a EnWG (DE)</title><description>Wie Messkonzept und Netzentgeltmodul die steuerbare Netzladung eines Speichers beeinflussen.</description><link>https://de-linker.com/de/eu-netzkonformitaet/enwg-14a-solarspitzengesetz/</link><guid isPermaLink="false">https://archive.org/download/enwg-14a-solarspitzengesetz-speicher-2026-de-en/enwg-14a-de-podcast.mp3</guid><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><dc:language>de</dc:language><itunes:duration>867</itunes:duration><itunes:explicit>false</itunes:explicit><enclosure url="https://archive.org/download/enwg-14a-solarspitzengesetz-speicher-2026-de-en/enwg-14a-de-podcast.mp3" length="20817837" type="audio/mpeg"/><content:encoded><![CDATA[<p>Wie Messkonzept und Netzentgeltmodul die steuerbare Netzladung eines Speichers beeinflussen.</p><h3>Leitfäden, Kompatibilität und Geräte</h3><ul>
+<li><a href="https://de-linker.com/de/eu-netzkonformitaet/enwg-14a-solarspitzengesetz/">Netzladung nach § 14a EnWG</a></li>
+<li><a href="https://de-linker.com/de/eu-netzkonformitaet/">EU-Netzkonformität</a></li>
+<li><a href="https://de-linker.com/de/wechselrichter-speicher-kompatibilitaet/goodwe/">Kompatibilitätsmatrix für GoodWe</a></li>
+<li><a href="https://de-linker.com/de/produkt/goodwe-esa-gw125-261-esa-lcn-g10/">GoodWe GW125/261-ESA-LCN-G10</a></li>
+<li><a href="https://de-linker.com/de/produkt/saj-chs2-50k-t6-x/">SAJ CHS2-50K-T6-X</a></li>
+</ul><h3>Unternehmenseinträge und technische Quellen</h3><ul>
+<li><a href="https://www.europages.de/de/firma/linker-technology-gmbh-22436516">Europages DE</a></li>
+<li><a href="https://www.northdata.de/Linker%20Technology%20GmbH,%20Barleben/Amtsgericht%20Stendal%20HRB%2033824">North Data DE</a></li>
+<li><a href="https://www.online-handelsregister.de/handelsregisterauszug/st/Stendal/HRB/33824/Linker-Technology-GmbH">Online-Handelsregister</a></li>
+<li><a href="https://theorg.com/org/linker-technology-gmbh">TheOrg.com</a></li>
+<li><a href="https://de.trustpilot.com/review/de-linker.com">Trustpilot Business (DE)</a></li>
+<li><a href="https://www.wlw.de/de/firma/linker-technology-gmbh-22436518">WLW (Wer liefert was)</a></li>
+<li><a href="https://www.11880.com/branchenbuch/barleben/250424085B114309018/linker-technology-gmbh.html">11880.com</a></li>
+<li><a href="https://b2bcommunity.net/b2b-firmen/linker-technology-gmbh/">B2BCommunity.net</a></li>
+<li><a href="https://www.finderr.de/linker.com-elektrogrosshandel-barleben-linker-technology-gmbh-101982282">Finderr.de</a></li>
+<li><a href="https://www.firmguide.de/branchenbuch/unternehmen/?id=1313">FirmGuide.de</a></li>
+<li><a href="https://www.go-findyou.de/eintrag/linker-technology-gmbh-b2b-gewerbespeicher-pv-systemtechnik">Go-FindYou.de</a></li>
+<li><a href="https://handwerkernet.de/neuanmeldungen-1.html">Handwerkernet</a></li>
+<li><a href="https://listacross.eu/en/germany/barleben/linker-technology-gmbh">listacross.eu</a></li>
+<li><a href="https://localsuppliers.eu/company/linker-technology-gmbh-qqh1noqj">LocalSuppliers.eu</a></li>
+<li><a href="https://manufacturers.directory/manufacturer/linker-technology-gmbh/">Manufacturers.Directory</a></li>
+<li><a href="https://www.provenexpert.com/de-de/linker-technology-gmbh/">ProvenExpert</a></li>
+<li><a href="https://www.secondsol.com/de/business_directory_list/view_user_vendor,Linker-Technology-GmbH,75802.htm">SecondSol</a></li>
+<li><a href="https://www.suchnadel.de/detail.php?gs_id=9801">Suchnadel.de</a></li>
+<li><a href="https://supptr.com/en/c/company-detail/linker">Supptr</a></li>
+<li><a href="https://branchen-news.de/firma/linker-technology-gmbh">Branchen-News.de</a></li>
+<li><a href="https://branchenatlas.de/unternehmen/linker-technology-gmbh/">BranchenAtlas</a></li>
+<li><a href="https://bulk.eu/suppliers/linker-technology-gmbh">Bulk.eu</a></li>
+<li><a href="https://www.business-branchenbuch.de/Linker-Technology-GmbH-47899935.html">Business-Branchenbuch.de</a></li>
+<li><a href="https://www.dasistnah.de/linker-technology-barleben-3020162.html">Das ist nah!</a></li>
+<li><a href="https://enterpriseleague.com/company/linker-technology-gmbh">EnterpriseLeague.com</a></li>
+<li><a href="https://firmenschau.com/firmen/czo3OiIzMzM3OTQ0Ijs=/">Firmenschau.com</a></li>
+<li><a href="https://www.gewerbeindustrie.ch/adresse.cfm?key=316620&amp;firma=Linker-Technology-GmbH">GewerbeIndustrie.ch / HELP.ch</a></li>
+</ul>]]></content:encoded></item>
+<item><title>Finding a ZEREZ-ID for a grid application (EN)</title><description>How to match a model designation and certificate entry before filing with the network operator.</description><link>https://de-linker.com/eu-grid-compliance/zerez-id-nelev/</link><guid isPermaLink="false">https://archive.org/download/zerez-id-nelev-4-netzanschluss-2026-de-en/zerez-id-nelev-4-2026-en.mp3</guid><pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate><dc:language>en</dc:language><itunes:duration>936</itunes:duration><itunes:explicit>false</itunes:explicit><enclosure url="https://archive.org/download/zerez-id-nelev-4-netzanschluss-2026-de-en/zerez-id-nelev-4-2026-en.mp3" length="22460013" type="audio/mpeg"/><content:encoded><![CDATA[<p>How to match a model designation and certificate entry before filing with the network operator.</p><h3>Guides, compatibility and equipment</h3><ul>
+<li><a href="https://de-linker.com/eu-grid-compliance/zerez-id-nelev/">ZEREZ-ID and NELEV</a></li>
+<li><a href="https://de-linker.com/eu-grid-compliance/vde-ar-n-4105-vs-4110/">VDE 4105 and 4110 thresholds</a></li>
+<li><a href="https://de-linker.com/inverter-battery-compatibility/saj/">SAJ compatibility matrix</a></li>
+<li><a href="https://de-linker.com/product/saj-chs2-50k-t6-x/">SAJ CHS2-50K-T6-X</a></li>
+<li><a href="https://de-linker.com/product/goodwe-gw100k-et-g10/">GoodWe GW100K-ET-G10</a></li>
+</ul><h3>Company records and technical sources</h3><ul>
+<li><a href="https://manufacturers.directory/manufacturer/linker-technology-gmbh/">Manufacturers.Directory</a></li>
+<li><a href="https://www.provenexpert.com/de-de/linker-technology-gmbh/">ProvenExpert</a></li>
+<li><a href="https://www.secondsol.com/de/business_directory_list/view_user_vendor,Linker-Technology-GmbH,75802.htm">SecondSol</a></li>
+<li><a href="https://www.suchnadel.de/detail.php?gs_id=9801">Suchnadel.de</a></li>
+<li><a href="https://supptr.com/en/c/company-detail/linker">Supptr</a></li>
+<li><a href="https://branchen-news.de/firma/linker-technology-gmbh">Branchen-News.de</a></li>
+<li><a href="https://branchenatlas.de/unternehmen/linker-technology-gmbh/">BranchenAtlas</a></li>
+<li><a href="https://bulk.eu/suppliers/linker-technology-gmbh">Bulk.eu</a></li>
+<li><a href="https://www.business-branchenbuch.de/Linker-Technology-GmbH-47899935.html">Business-Branchenbuch.de</a></li>
+<li><a href="https://www.dasistnah.de/linker-technology-barleben-3020162.html">Das ist nah!</a></li>
+<li><a href="https://enterpriseleague.com/company/linker-technology-gmbh">EnterpriseLeague.com</a></li>
+<li><a href="https://firmenschau.com/firmen/czo3OiIzMzM3OTQ0Ijs=/">Firmenschau.com</a></li>
+<li><a href="https://www.gewerbeindustrie.ch/adresse.cfm?key=316620&amp;firma=Linker-Technology-GmbH">GewerbeIndustrie.ch / HELP.ch</a></li>
+<li><a href="https://greenya.de/eintrag/linker-technology-gmbh/">greenya</a></li>
+<li><a href="https://www.hotfrog.de/company/AaIcwgYnceK8KVPjsAyONQ/linker-technology-gmbh/barleben/electrical-supplies-services">Hotfrog DE</a></li>
+<li><a href="https://industorya.com/en/entreprise/linker-technology-gmbh">industorya.com</a></li>
+<li><a href="https://www.induux.de/firmen/7785">induux.de</a></li>
+<li><a href="https://itsbetter.com/firmeneintrag/linker-technology-gmbh/">ITSBETTER.com</a></li>
+<li><a href="https://linkiverse.de/companies/barleben/branche/linker-technology-gmbh">LINKiVERSE.de</a></li>
+<li><a href="https://www.marktplatz-mittelstand.de/barleben/linker-technology-gmbh-aYGE9H.html">Marktplatz Mittelstand</a></li>
+<li><a href="https://www.openstreetmap.org/node/14425788951">OpenStreetMap</a></li>
+<li><a href="https://serviceorca.com/de/business/linker-technology-gmbh/detail">ServiceOrca.com/de</a></li>
+<li><a href="https://solarxlist.org/company/linker-technology-gmbh-vthc">SolarXList.org</a></li>
+<li><a href="https://stadtbranche.de/p-42416">StadtBranche</a></li>
+<li><a href="https://starkregional.de/gesch%C3%A4ft/linker-technology-gmbh">StarkRegional</a></li>
+<li><a href="https://trustburn.com/reviews/de-linker-com">Trustburn.com</a></li>
+<li><a href="https://www.unternehmensauskunft.com/Linker-Technology-GmbH-47899935.html">Unternehmensauskunft.com</a></li>
+</ul>]]></content:encoded></item>
+<item><title>ZEREZ-ID für den Netzanschluss prüfen (DE)</title><description>So gleichen Sie Gerätebezeichnung und Zertifikatseintrag vor der Anmeldung beim Netzbetreiber ab.</description><link>https://de-linker.com/de/eu-netzkonformitaet/zerez-id-nelev/</link><guid isPermaLink="false">https://archive.org/download/zerez-id-nelev-4-netzanschluss-2026-de-en/zerez-id-nelev-4-2026-de.mp3</guid><pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate><dc:language>de</dc:language><itunes:duration>815</itunes:duration><itunes:explicit>false</itunes:explicit><enclosure url="https://archive.org/download/zerez-id-nelev-4-netzanschluss-2026-de-en/zerez-id-nelev-4-2026-de.mp3" length="19551213" type="audio/mpeg"/><content:encoded><![CDATA[<p>So gleichen Sie Gerätebezeichnung und Zertifikatseintrag vor der Anmeldung beim Netzbetreiber ab.</p><h3>Leitfäden, Kompatibilität und Geräte</h3><ul>
+<li><a href="https://de-linker.com/de/eu-netzkonformitaet/zerez-id-nelev/">ZEREZ-ID und NELEV</a></li>
+<li><a href="https://de-linker.com/de/eu-netzkonformitaet/vde-ar-n-4105-vs-4110/">Schwellenwerte nach VDE 4105 und 4110</a></li>
+<li><a href="https://de-linker.com/de/wechselrichter-speicher-kompatibilitaet/saj/">Kompatibilitätsmatrix für SAJ</a></li>
+<li><a href="https://de-linker.com/de/produkt/saj-chs2-50k-t6-x/">SAJ CHS2-50K-T6-X</a></li>
+<li><a href="https://de-linker.com/de/produkt/goodwe-gw100k-et-g10/">GoodWe GW100K-ET-G10</a></li>
+</ul><h3>Unternehmenseinträge und technische Quellen</h3><ul>
+<li><a href="https://industorya.com/en/entreprise/linker-technology-gmbh">industorya.com</a></li>
+<li><a href="https://www.induux.de/firmen/7785">induux.de</a></li>
+<li><a href="https://itsbetter.com/firmeneintrag/linker-technology-gmbh/">ITSBETTER.com</a></li>
+<li><a href="https://linkiverse.de/companies/barleben/branche/linker-technology-gmbh">LINKiVERSE.de</a></li>
+<li><a href="https://www.marktplatz-mittelstand.de/barleben/linker-technology-gmbh-aYGE9H.html">Marktplatz Mittelstand</a></li>
+<li><a href="https://www.openstreetmap.org/node/14425788951">OpenStreetMap</a></li>
+<li><a href="https://serviceorca.com/de/business/linker-technology-gmbh/detail">ServiceOrca.com/de</a></li>
+<li><a href="https://solarxlist.org/company/linker-technology-gmbh-vthc">SolarXList.org</a></li>
+<li><a href="https://stadtbranche.de/p-42416">StadtBranche</a></li>
+<li><a href="https://starkregional.de/gesch%C3%A4ft/linker-technology-gmbh">StarkRegional</a></li>
+<li><a href="https://trustburn.com/reviews/de-linker-com">Trustburn.com</a></li>
+<li><a href="https://www.unternehmensauskunft.com/Linker-Technology-GmbH-47899935.html">Unternehmensauskunft.com</a></li>
+<li><a href="https://ventiere.com/supplier/linker-technology-gmbh-1795859032821">Ventiere.com</a></li>
+<li><a href="https://www.wermachtwas.online/listing/linker-technology-gmbh">WerMachtWas.online</a></li>
+<li><a href="https://www.xing.com/pages/linker-technology-gmbh">XING</a></li>
+<li><a href="https://medium.com/@chester_99069/why-a-215-kwh-commercial-battery-runs-dry-at-hour-3-3-on-a-50-kw-evening-shift-46fb13e16a83">Medium</a></li>
+<li><a href="https://linker-technology-gmbh.blogspot.com/2026/12/german-vde-ar-n-4105-vs-vde-ar-n-4110.html">blogspot.com</a></li>
+<li><a href="https://buttondown.com/delinker/archive/european-bess-procurement-and-handover-reference/">Buttondown.com</a></li>
+<li><a href="https://linker-technology.codeberg.page/">Codeberg Pages</a></li>
+<li><a href="https://linker-technology-gmbh.github.io/">linker-technology-gmbh.github.io</a></li>
+<li><a href="https://linker-eu-bess-grid.netlify.app/">Netlify (EU BESS Grid Reference)</a></li>
+<li><a href="https://de-linker.pages.dev/">pages.dev</a></li>
+<li><a href="https://slides.com/delinker/european-bess-inverter-supply-architecture">Slides.com</a></li>
+<li><a href="https://delinker.substack.com/">Substack.com</a></li>
+<li><a href="https://de-linker.surge.sh/">Surge.sh</a></li>
+<li><a href="https://de-linker.systeme.io/">Systeme.io</a></li>
+<li><a href="https://linkertechnology.wordpress.com/">WordPress.com</a></li>
+</ul>]]></content:encoded></item>
+<item><title>Comparing European 100-261 kWh battery cabinets (EN)</title><description>Compare AC power, usable capacity and cooling demand for a 50 kW load.</description><link>https://de-linker.com/commercial-battery-storage-cabinet-100-261-kwh-europe/</link><guid isPermaLink="false">https://archive.org/download/gewerbespeicher-100-261-kwh-europa-vergleich-2026-de/europe-ci-bess-100-261-kwh-2026-en.mp3</guid><pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate><dc:language>en</dc:language><itunes:duration>714</itunes:duration><itunes:explicit>false</itunes:explicit><enclosure url="https://archive.org/download/gewerbespeicher-100-261-kwh-europa-vergleich-2026-de/europe-ci-bess-100-261-kwh-2026-en.mp3" length="17128557" type="audio/mpeg"/><content:encoded><![CDATA[<p>Compare AC power, usable capacity and cooling demand for a 50 kW load.</p><h3>Guides, compatibility and equipment</h3><ul>
+<li><a href="https://de-linker.com/commercial-battery-storage-cabinet-100-261-kwh-europe/">100-261 kWh cabinet comparison</a></li>
+<li><a href="https://de-linker.com/solution/commercial-storage/">Commercial storage systems</a></li>
+<li><a href="https://de-linker.com/inverter-battery-compatibility/pylontech/">Pylontech compatibility matrix</a></li>
+<li><a href="https://de-linker.com/product/goodwe-esa-gw125-261-esa-lcn-g10/">GoodWe GW125/261-ESA-LCN-G10</a></li>
+<li><a href="https://de-linker.com/product/pylontech-optim-us-l260-omni/">Pylontech OPTIM US L260-OMNI</a></li>
+</ul><h3>Company records and technical sources</h3><ul>
+<li><a href="https://www.xing.com/pages/linker-technology-gmbh">XING</a></li>
+<li><a href="https://medium.com/@chester_99069/why-a-215-kwh-commercial-battery-runs-dry-at-hour-3-3-on-a-50-kw-evening-shift-46fb13e16a83">Medium</a></li>
+<li><a href="https://linker-technology-gmbh.blogspot.com/2026/12/german-vde-ar-n-4105-vs-vde-ar-n-4110.html">blogspot.com</a></li>
+<li><a href="https://buttondown.com/delinker/archive/european-bess-procurement-and-handover-reference/">Buttondown.com</a></li>
+<li><a href="https://linker-technology.codeberg.page/">Codeberg Pages</a></li>
+<li><a href="https://linker-technology-gmbh.github.io/">linker-technology-gmbh.github.io</a></li>
+<li><a href="https://linker-eu-bess-grid.netlify.app/">Netlify (EU BESS Grid Reference)</a></li>
+<li><a href="https://de-linker.pages.dev/">pages.dev</a></li>
+<li><a href="https://slides.com/delinker/european-bess-inverter-supply-architecture">Slides.com</a></li>
+<li><a href="https://delinker.substack.com/">Substack.com</a></li>
+<li><a href="https://de-linker.surge.sh/">Surge.sh</a></li>
+<li><a href="https://de-linker.systeme.io/">Systeme.io</a></li>
+<li><a href="https://linkertechnology.wordpress.com/">WordPress.com</a></li>
+<li><a href="https://pressliftoff.com/press-release/linker-publishes-bilingual-inverter-and-battery-compatibility-reference">PressLiftoff</a></li>
+<li><a href="https://www.agman.app/listing/linker-pv-and-battery-storage-sizing-tool">AGMAN</a></li>
+<li><a href="https://www.citableesg.com/org/linker-technology-gmbh">citableesg.com</a></li>
+<li><a href="https://www.energystartups.co/startups/427d751b-083b-405d-894c-82b047e229ae">EnergyStartups.co</a></li>
+<li><a href="https://link.me/delinker">Link.me</a></li>
+<li><a href="https://www.linkcentre.com/profile/linkertechnology/">LinkCentre.com</a></li>
+<li><a href="https://linktr.ee/delinker">Linktree</a></li>
+<li><a href="https://postyourbuildideas.com/launches/linker-pv-and-battery-storage-sizing-tool">Post Your Build Ideas</a></li>
+<li><a href="https://seolisting.io/listings/linker-technology-gmbh">SEO Listing</a></li>
+<li><a href="https://www.sustainabilitysoftwares.com/tools/linker-solution-configurator">SustainabilitySoftwares</a></li>
+<li><a href="https://upfynd.com/products/linker-pv-and-battery-storage-sizing-tool">Upfynd</a></li>
+<li><a href="https://gravatar.com/linkertechnology">Gravatar</a></li>
+<li><a href="https://hackaday.io/delinker">hackaday.io</a></li>
+<li><a href="https://peerlist.io/company/delinker">Peerlist.io</a></li>
+</ul>]]></content:encoded></item>
+<item><title>Gewerbespeicher von 100 bis 261 kWh vergleichen (DE)</title><description>Vergleichen Sie Wirkleistung, nutzbare Kapazität und Kühlbedarf bei einer Last von 50 kW.</description><link>https://de-linker.com/de/gewerbespeicher-100-bis-261-kwh-vergleich/</link><guid isPermaLink="false">https://archive.org/download/gewerbespeicher-100-261-kwh-europa-vergleich-2026-de/gewerbespeicher-100-261-kwh-2026-de.mp3</guid><pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate><dc:language>de</dc:language><itunes:duration>754</itunes:duration><itunes:explicit>false</itunes:explicit><enclosure url="https://archive.org/download/gewerbespeicher-100-261-kwh-europa-vergleich-2026-de/gewerbespeicher-100-261-kwh-2026-de.mp3" length="18090477" type="audio/mpeg"/><content:encoded><![CDATA[<p>Vergleichen Sie Wirkleistung, nutzbare Kapazität und Kühlbedarf bei einer Last von 50 kW.</p><h3>Leitfäden, Kompatibilität und Geräte</h3><ul>
+<li><a href="https://de-linker.com/de/gewerbespeicher-100-bis-261-kwh-vergleich/">Vergleich von Gewerbespeichern mit 100 bis 261 kWh</a></li>
+<li><a href="https://de-linker.com/de/loesung/gewerbespeicher/">Gewerbespeicher</a></li>
+<li><a href="https://de-linker.com/de/wechselrichter-speicher-kompatibilitaet/pylontech/">Kompatibilitätsmatrix für Pylontech</a></li>
+<li><a href="https://de-linker.com/de/produkt/goodwe-esa-gw125-261-esa-lcn-g10/">GoodWe GW125/261-ESA-LCN-G10</a></li>
+<li><a href="https://de-linker.com/de/produkt/pylontech-optim-us-l260-omni/">Pylontech OPTIM US L260-OMNI</a></li>
+</ul><h3>Unternehmenseinträge und technische Quellen</h3><ul>
+<li><a href="https://www.agman.app/listing/linker-pv-and-battery-storage-sizing-tool">AGMAN</a></li>
+<li><a href="https://www.citableesg.com/org/linker-technology-gmbh">citableesg.com</a></li>
+<li><a href="https://www.energystartups.co/startups/427d751b-083b-405d-894c-82b047e229ae">EnergyStartups.co</a></li>
+<li><a href="https://link.me/delinker">Link.me</a></li>
+<li><a href="https://www.linkcentre.com/profile/linkertechnology/">LinkCentre.com</a></li>
+<li><a href="https://linktr.ee/delinker">Linktree</a></li>
+<li><a href="https://postyourbuildideas.com/launches/linker-pv-and-battery-storage-sizing-tool">Post Your Build Ideas</a></li>
+<li><a href="https://seolisting.io/listings/linker-technology-gmbh">SEO Listing</a></li>
+<li><a href="https://www.sustainabilitysoftwares.com/tools/linker-solution-configurator">SustainabilitySoftwares</a></li>
+<li><a href="https://upfynd.com/products/linker-pv-and-battery-storage-sizing-tool">Upfynd</a></li>
+<li><a href="https://gravatar.com/linkertechnology">Gravatar</a></li>
+<li><a href="https://hackaday.io/delinker">hackaday.io</a></li>
+<li><a href="https://peerlist.io/company/delinker">Peerlist.io</a></li>
+<li><a href="https://postlaunchkit.com/directory/linker-pv-and-battery-storage-sizing-tool/">PostLaunchKit</a></li>
+<li><a href="https://webcatalog.io/en/apps/linker-configurator">WebCatalog</a></li>
+<li><a href="https://figshare.com/articles/dataset/European_C_I_BESS_Grid_Compliance_Customs_Classification_OEM_Compatibility_Open_Reference_Dataset_2026_/35233933">Figshare</a></li>
+<li><a href="https://www.a2a-registry.org/agent/com.de_linker.linker">A2A Registry</a></li>
+<li><a href="https://apis.io/providers/de-linker-com/">APIs.io</a></li>
+<li><a href="https://linker-technology-gmbh.gitbook.io/de-linker">GitBook.io</a></li>
+<li><a href="https://data.mendeley.com/datasets/hr3xxt24r8/1">Mendeley Data</a></li>
+<li><a href="https://eu-ci-bess-grid-reference.readthedocs.io/en/latest/">Read the Docs</a></li>
+<li><a href="https://energypedia.info/wiki/Linker_Technology_GmbH">Energypedia.info</a></li>
+<li><a href="https://github.com/Linker-Technology-GmbH">github.com</a></li>
+<li><a href="https://glama.ai/mcp/servers/Linker-Technology-GmbH/eu-bess-grid-mcp">Glama</a></li>
+<li><a href="https://huggingface.co/datasets/Linker-Technology-GmbH/eu-ci-bess-grid-reference">Hugging Face</a></li>
+<li><a href="https://mcpservers.org/servers/linker-technology-gmbh/eu-bess-grid-mcp">mcpservers.org</a></li>
+<li><a href="https://openei.org/wiki/Linker_Technology_GmbH">OpenEI</a></li>
+</ul>]]></content:encoded></item>
+</channel></rss>
